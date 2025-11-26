@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jakub Rząca – Digital Marketing</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body class="bg-gray-900 text-white">
+
+  <!-- NAV -->
+  <nav id="nav" class="fixed top-0 w-full bg-gray-900/95 backdrop-blur-sm z-50 border-b border-gray-800">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <div class="flex items-center space-x-3">
+        <div class="w-10 h-10 bg-gradient-to-br from-purple-500 to-pink-500 rounded-lg flex items-center justify-center font-bold text-lg">
+          JR
+        </div>
+        <span class="font-semibold text-lg hidden sm:block">Jakub Rząca</span>
+      </div>
+
+      <div class="hidden md:flex space-x-8">
+        <button onclick="scrollToSection('about')" class="hover:text-purple-400 transition-colors">O mnie</button>
+        <button onclick="scrollToSection('services')" class="hover:text-purple-400 transition-colors">Usługi</button>
+        <button onclick="scrollToSection('projects')" class="hover:text-purple-400 transition-colors">Projekty</button>
+        <button onclick="scrollToSection('contact')" class="hover:text-purple-400 transition-colors">Kontakt</button>
+      </div>
+
+      <button onclick="toggleMenu()" class="md:hidden text-white">
+        <div class="space-y-1">
+          <div class="w-6 h-0.5 bg-white"></div>
+          <div class="w-6 h-0.5 bg-white"></div>
+          <div class="w-6 h-0.5 bg-white"></div>
+        </div>
+      </button>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <div id="mobileMenu" class="hidden md:hidden bg-gray-800 border-t border-gray-700">
+      <button onclick="scrollToSection('about')" class="block w-full text-left px-6 py-3 hover:bg-gray-700">O mnie</button>
+      <button onclick="scrollToSection('services')" class="block w-full text-left px-6 py-3 hover:bg-gray-700">Usługi</button>
+      <button onclick="scrollToSection('projects')" class="block w-full text-left px-6 py-3 hover:bg-gray-700">Projekty</button>
+      <button onclick="scrollToSection('contact')" class="block w-full text-left px-6 py-3 hover:bg-gray-700">Kontakt</button>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section id="hero" class="min-h-screen flex items-center justify-center px-6 pt-20">
+    <div class="max-w-4xl mx-auto text-center">
+      <div class="mb-6 inline-block">
+        <span class="bg-purple-500/20 text-purple-300 px-4 py-2 rounded-full text-sm font-medium">
+          Digital Marketing Specialist
+        </span>
+      </div>
+
+      <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+        Cześć, fajnie<br />że wpadłeś!
+      </h1>
+
+      <div class="text-xl md:text-2xl text-gray-300 mb-4">
+        <span class="text-purple-400 font-semibold">Jakub Rząca</span>
+      </div>
+
+      <p class="text-xl md:text-2xl text-gray-300 mb-12 leading-relaxed">
+        Zajmuję się <span class="text-purple-400 font-semibold">digital marketingiem dla ecommerce</span>.<br />
+        Łączę email marketing, automatyzacje, strategię oraz performance marketing.
+      </p>
+
+      <div class="flex flex-col sm:flex-row gap-4 justify-center">
+        <button onclick="scrollToSection('projects')" class="bg-purple-500 hover:bg-purple-600 text-white px-8 py-4 rounded-lg font-semibold flex items-center justify-center gap-2 hover:scale-105 transition">
+          Zobacz projekty
+          <i data-lucide="chevron-right"></i>
+        </button>
+
+        <button onclick="scrollToSection('contact')" class="bg-gray-800 hover:bg-gray-700 text-white px-8 py-4 rounded-lg font-semibold border border-gray-700">
+          Napisz do mnie
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="py-20 px-6 bg-gray-800/50">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl md:text-5xl font-bold mb-12 text-center">O mnie</h2>
+
+      <div class="bg-gray-800 rounded-2xl p-8 md:p-12 border border-gray-700 space-y-8">
+        <div class="flex items-start gap-4">
+          <i data-lucide="sparkles" class="text-purple-400"></i>
+          <p class="text-lg text-gray-300">
+            Mam na imię <span class="font-semibold text-white">Kuba</span> i od dwóch lat działam w digital marketingu.
+            Moją najmocniejszą stroną jest <span class="text-purple-400 font-semibold">email marketing i automatyzacja marketingu</span>.
+          </p>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <i data-lucide="target" class="text-purple-400"></i>
+          <p class="text-lg text-gray-300">
+            Łączę kreatywność z analitycznym myśleniem, dzięki czemu tworzę <span class="font-semibold text-white">skuteczne i przemyślane strategie</span>.
+          </p>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <i data-lucide="trending-up" class="text-purple-400"></i>
+          <p class="text-lg text-gray-300">
+            Zajmuję się także <span class="text-white font-semibold">SEO contentem oraz reklamami Meta</span>.
+          </p>
+        </div>
+
+        <div class="flex items-start gap-4">
+          <i data-lucide="pen-tool" class="text-purple-400"></i>
+          <p class="text-lg text-gray-300">
+            Budowałem flowy, kampanie i customer journeys dla sklepów e-commerce.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="py-20 px-6">
+    <div class="max-w-6xl mx-auto">
+      <h2 class="text-4xl md:text-5xl font-bold mb-4 text-center">Jak mogę Ci pomóc</h2>
+      <p class="text-gray-400 text-center mb-16 text-lg">Kompleksowe usługi digital marketingu</p>
+
+      <div class="grid md:grid-cols-2 gap-6">
+        <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 hover:border-purple-500 transition">
+          <i data-lucide="mail" class="text-purple-400 mb-4" size="32"></i>
+          <h3 class="text-2xl font-bold mb-3">Email marketing</h3>
+          <p class="text-gray-300">Wdrażam oraz tworzę strategię dla Twojego sklepu.</p>
+        </div>
+
+        <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 hover:border-purple-500 transition">
+          <i data-lucide="sparkles" class="text-purple-400 mb-4"></i>
+          <h3 class="text-2xl font-bold mb-3">Marketing automation</h3>
+          <p class="text-gray-300">Projektuję customer journeys, które działają 24/7.</p>
+        </div>
+
+        <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 hover:border-purple-500 transition">
+          <i data-lucide="pen-tool" class="text-purple-400 mb-4"></i>
+          <h3 class="text-2xl font-bold mb-3">SEO & copy</h3>
+          <p class="text-gray-300">Tworzę treści przyjazne ludziom i algorytmom.</p>
+        </div>
+
+        <div class="bg-gray-800 rounded-xl p-8 border border-gray-700 hover:border-purple-500 transition">
+          <i data-lucide="target" class="text-purple-400 mb-4"></i>
+          <h3 class="text-2xl font-bold mb-3">Meta Ads</h3>
+          <p class="text-gray-300">Reklamy, które wspierają sprzedaż.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects" class="py-20 px-6 bg-gray-800/50">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl md:text-5xl font-bold mb-6">Moje projekty</h2>
+      <p class="text-xl text-gray-300 mb-12">Przykładowe maile, automatyzacje i artykuły SEO</p>
+
+      <a href="https://drive.google.com/drive/folders/14pxFI_bcEJdWADP3tlIlDfX7sMA3fiaT?usp=drive_link"
+         target="_blank"
+         class="inline-flex items-center gap-3 bg-purple-500 hover:bg-purple-600 text-white px-10 py-5 rounded-lg font-semibold text-lg hover:scale-105 transition">
+        Zobacz portfolio
+        <i data-lucide="chevron-right"></i>
+      </a>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="py-20 px-6">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-4xl md:text-5xl font-bold mb-6 text-center">Zbudujmy coś razem!</h2>
+      <p class="text-xl text-gray-300 mb-12 text-center">📬 Odezwij się</p>
+
+      <div id="successBox" class="hidden mb-8 bg-green-500/20 border border-green-500 rounded-lg p-4 flex items-center gap-3">
+        <i data-lucide="check-circle" class="text-green-400"></i>
+        <div>
+          <p class="text-green-400 font-semibold">Wiadomość wysłana!</p>
+        </div>
+      </div>
+
+      <div id="errorBox" class="hidden mb-8 bg-red-500/20 border border-red-500 rounded-lg p-4 flex items-center gap-3">
+        <i data-lucide="alert-circle" class="text-red-400"></i>
+        <div>
+          <p class="text-red-400 font-semibold">Wystąpił błąd</p>
+        </div>
+      </div>
+
+      <div class="bg-gray-800 rounded-2xl p-8 md:p-12 border border-gray-700 mb-12">
+        <form id="contactForm" class="space-y-6">
+          <div>
+            <label class="block mb-2 text-gray-300">Imię *</label>
+            <input id="name" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-3" placeholder="Twoje imię" />
+          </div>
+
+          <div>
+            <label class="block mb-2 text-gray-300">Email *</label>
+            <input id="email" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-3" placeholder="twoj@email.pl" />
+          </div>
+
+          <div>
+            <label class="block mb-2 text-gray-300">Wiadomość *</label>
+            <textarea id="message" rows="5" class="w-full bg-gray-900 border border-gray-700 rounded-lg px-4 py-3"></textarea>
+          </div>
+
+          <button type="submit" class="w-full bg-purple-500 hover:bg-purple-600 text-white px-8 py-4 rounded-lg font-semibold hover:scale-105 transition">
+            Wyślij wiadomość
+          </button>
+        </form>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6">
+        <a href="https://calendly.com/jcob-business-writting" target="_blank" class="bg-gray-800 hover:bg-gray-700 p-6 rounded-xl border border-gray-700 flex items-center gap-3">
+          <i data-lucide="calendar"></i>
+          <div>
+            <div class="font-semibold">Zarezerwuj call</div>
+          </div>
+        </a>
+
+        <a href="https://www.linkedin.com/in/jakub-rząca-435b1b265" target="_blank" class="bg-gray-800 hover:bg-gray-700 p-6 rounded-xl border border-gray-700 flex items-center gap-3">
+          <i data-lucide="linkedin"></i>
+          <div>
+            <div class="font-semibold">LinkedIn</div>
+          </div>
+        </a>
+
+        <a href="mailto:jcob.business.writting@gmail.com" class="bg-gray-800 hover:bg-gray-700 p-6 rounded-xl border border-gray-700 flex items-center gap-3">
+          <i data-lucide="mail"></i>
+          <div>
+            <div class="font-semibold">Email</div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="py-8 px-6 border-t border-gray-800 text-center text-gray-400">
+    © 2025 Jakub Rząca
+  </footer>
+
+  <!-- SCROLL TOP BTN -->
+  <button id="scrollTopBtn" class="hidden fixed bottom-8 right-8 bg-purple-500 hover:bg-purple-600 text-white p-4 rounded-full shadow-lg hover:scale-110 transition">
+    <i data-lucide="arrow-up"></i>
+  </button>
+
+  <script>
+    lucide.createIcons();
+
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: "smooth" });
+      document.getElementById("mobileMenu").classList.add("hidden");
+    }
+
+    function toggleMenu() {
+      document.getElementById("mobileMenu").classList.toggle("hidden");
+    }
+
+    const scrollBtn = document.getElementById("scrollTopBtn");
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 500) scrollBtn.classList.remove("hidden");
+      else scrollBtn.classList.add("hidden");
+    });
+    scrollBtn.onclick = () => window.scrollTo({ top: 0, behavior: "smooth" });
+
+    document.getElementById("contactForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const name = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const message = document.getElementById("message").value.trim();
+
+      if (!name || !email || !message || message.length < 10) {
+        document.getElementById("errorBox").classList.remove("hidden");
+        return;
+      }
+
+      document.getElementById("errorBox").classList.add("hidden");
+      document.getElementById("successBox").classList.remove("hidden");
+
+      this.reset();
+
+      setTimeout(() => {
+        document.getElementById("successBox").classList.add("hidden");
+      }, 4000);
+    });
+  </script>
+
+</body>
+</html>
